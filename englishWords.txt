@@ -1,0 +1,25 @@
+Hello
+Thank you
+Sorry
+Yes
+No
+Water
+Rice
+Bread
+Coffee
+House
+School
+Friends
+Family
+Mother
+Father
+Dog
+Cat
+Motorbike
+Money
+Market
+One
+Two
+Three
+Beautiful
+Delicious
